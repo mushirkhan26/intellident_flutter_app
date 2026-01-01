@@ -15,6 +15,7 @@ class BottomNavScreen extends StatelessWidget {
       child: Consumer<BottomNavViewModel>(
         builder: (context, vm, _) {
           return Scaffold(
+            backgroundColor: Colors.white,
             body: IndexedStack(
               index: vm.currentIndex,
               children: const [
@@ -24,6 +25,8 @@ class BottomNavScreen extends StatelessWidget {
               ],
             ),
             bottomNavigationBar: BottomNavigationBar(
+              backgroundColor: Colors.white,
+              selectedItemColor: Colors.black,
               currentIndex: vm.currentIndex,
               onTap: vm.changeTab,
               items: const [

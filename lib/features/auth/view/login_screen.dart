@@ -11,7 +11,8 @@ class LoginScreen extends StatelessWidget {
     return ChangeNotifierProvider(
       create: (_) => LoginViewModel(),
       child: Scaffold(
-        appBar: AppBar(title: const Text('Login')),
+        backgroundColor: Colors.white,
+        appBar: AppBar(title: const Text('Login'),backgroundColor: Colors.white,),
         body: Consumer<LoginViewModel>(
           builder: (context, vm, _) {
             return Padding(
@@ -43,6 +44,7 @@ class LoginScreen extends StatelessWidget {
                       width: double.infinity,
                       height: 48,
                       child: ElevatedButton(
+                        style: ElevatedButton.styleFrom(backgroundColor: Colors.white),
                         onPressed: vm.isLoading
                             ? null
                             : () => vm.login(context),
@@ -50,7 +52,7 @@ class LoginScreen extends StatelessWidget {
                             ? const CircularProgressIndicator(
                           color: Colors.white,
                         )
-                            : const Text('Login'),
+                            : const Text('Login',style: TextStyle(color: Colors.black),),
                       ),
                     ),
                   ],

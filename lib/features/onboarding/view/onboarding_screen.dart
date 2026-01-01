@@ -11,6 +11,7 @@ class OnboardingScreen extends StatelessWidget {
     return ChangeNotifierProvider(
       create: (_) => OnboardingViewModel(),
       child: Scaffold(
+        backgroundColor: Colors.white,
         body: Consumer<OnboardingViewModel>(
           builder: (context, vm, _) {
             return Column(
@@ -61,11 +62,17 @@ class OnboardingScreen extends StatelessWidget {
                               MaterialPageRoute(builder: (_) => const LoginScreen()),
                             );
                           },
-                        child: const Text('Skip'),
+                        child: const Text('Skip',style: TextStyle(color: Colors.black),),
                       ),
                       ElevatedButton(
-                        onPressed: vm.isLastPage ? () {} : vm.nextPage,
-                        child: Text(vm.isLastPage ? 'Get Started' : 'Next'),
+                        style: ElevatedButton.styleFrom(backgroundColor: Colors.white),
+                        onPressed: vm.isLastPage ? () {
+                          Navigator.pushReplacement(
+                            context,
+                            MaterialPageRoute(builder: (_) => const LoginScreen()),
+                          );
+                        } : vm.nextPage,
+                        child: Text(vm.isLastPage ? 'Get Started' : 'Next',style: TextStyle(color: Colors.black),),
                       ),
                     ],
                   ),
