@@ -1,16 +1,34 @@
-# intellident_flutter_assignment
+# IntelliDent Flutter App
 
-A new Flutter project.
+This project is developed as part of the Flutter Developer Internship selection task for IntelliDent AI.
 
-## Getting Started
+##  Completed Tasks
 
-This project is a starting point for a Flutter application.
+###  Task 1: Onboarding Screens
+- 3 onboarding screens with title, description, and icon
+- Smooth navigation using PageView
+- Skip / Next / Get Started actions
+- Implemented using MVVM architecture
 
-A few resources to get you started if this is your first Flutter project:
+###  Task 2: Login Screen with Validation
+- Email and password input fields
+- Email format and minimum password length validation
+- Clear error messages
+- Loading state handling
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+###  Task 5: Bottom Navigation App Skeleton
+- Bottom navigation with Home, History, and Profile tabs
+- Screen state preserved using IndexedStack
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+##  Architecture
+This project follows **MVVM (Model–View–ViewModel)** architecture using **Provider** for state management.
+
+##  Technologies Used
+- Flutter
+- Dart
+- Provider
+
+## How to Run
+```bash
+flutter pub get
+flutter run
